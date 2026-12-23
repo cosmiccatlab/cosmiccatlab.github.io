@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.cosmiccatlab.manualktane",
+    "sha256_cert_fingerprints": ["50:C1:B3:DE:77:7A:93:E6:51:BA:FA:B8:06:B2:74:D5:08:BD:64:46:EB:F4:0F:B1:24:4D:B6:AE:FB:DE:55:0E"]
+  }
+}]
