@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.cosmiccatlab.manualktane",
-    "sha256_cert_fingerprints": ["50:C1:B3:DE:77:7A:93:E6:51:BA:FA:B8:06:B2:74:D5:08:BD:64:46:EB:F4:0F:B1:24:4D:B6:AE:FB:DE:55:0E"]
+    "sha256_cert_fingerprints": [
+      "69:80:6F:B5:9B:3B:DD:60:8E:99:56:13:33:B0:43:60:CC:03:85:46:BF:26:67:F7:11:82:98:FD:47:C7:39:DC",
+      "50:C1:B3:DE:77:7A:93:E6:51:BA:FA:B8:06:B2:74:D5:08:BD:64:46:EB:F4:0F:B1:24:4D:B6:AE:FB:DE:55:0E"
+    ]
   }
 }]
